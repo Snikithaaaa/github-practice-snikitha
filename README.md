@@ -1,1 +1,1 @@
-# github-practice-snikitha
+# github-practice
